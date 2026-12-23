@@ -1,23 +1,25 @@
 <img src="img/icon.png" alt="" width="96" height="96">
 
-# AIDevance Recorder — record meetings and webinars
+# AIDevance Recorder — record meetings, turn speech into text
 
-**[Download the latest version](https://github.com/AIDevance/aidevance-recorder-releases/releases/latest/download/AIDevance-Recorder.exe)** · [All releases](https://github.com/AIDevance/aidevance-recorder-releases/releases) · [Site](https://aidevance.github.io/recorder/) · [Русский ниже](#aidevance-recorder--запись-встреч-и-вебинаров)
+**[Download the latest version](https://github.com/AIDevance/aidevance-recorder-releases/releases/latest/download/AIDevance-Recorder.exe)** · [All releases](https://github.com/AIDevance/aidevance-recorder-releases/releases) · [Site](https://aidevance.github.io/recorder/) · [Русский ниже](#aidevance-recorder--запись-встреч-и-голос-в-текст)
 
-Records a meeting, a webinar or a call on your computer: your voice, the computer's sound, or both. Sound only, no video. Recordings stay with you and are sent nowhere.
+Records a meeting, a webinar or a call on your computer: your voice, the computer's sound, or both. And turns speech into text. Sound only, no video. Recordings and texts stay with you and are sent nowhere.
 
 ## What it does now
 
 - **Two checkboxes: the microphone and the computer's sound.** Turn on either one or both. The computer's sound is everything it plays: the webinar's host, the other person's voice.
 - **You see that the sound is there.** Each source has its own level, before and during a recording. If the microphone is silent, muted or blocked by Windows, the program says so in words.
 - **Record, pause, stop.** The time of the recording is shown large, and in the taskbar too.
+- **Speech to text.** After a recording the program writes the text itself, in Russian or English, with times and a mark showing whether it was the microphone or the computer. Any recording in the list can be turned into text too. It all happens on your computer, no sound is sent anywhere. Some words come out wrong: check what matters against the recording.
+- **Dictation.** Tick only the microphone, speak and stop: the text is on the screen at once, with a button to copy it.
+- **Speech models are up to you.** Only what you tick is downloaded (Russian is 51 MB, English is 37 MB); the models are shared by the AIDevance programs, are not downloaded twice, and can be erased in the same place.
 - **Long recordings are not lost.** The file is written to disk all the time: a crash costs only the last seconds. The computer does not fall asleep by itself while recording.
 - **Small files.** Opus: about 14 MB an hour for one source, about 20 MB an hour for two. With both, the microphone is on the left and the computer's sound on the right.
 - **A list of recordings** with their length and size; a click plays one, and a button opens the folder.
 
 ## Coming next
 
-- **Speech to text** on the computer itself, in Russian and English.
 - **A version for Android.**
 - **An English window.** The window is in Russian for now.
 
@@ -33,24 +35,26 @@ Every release lists the SHA-256 of the file. Third-party software in the program
 
 ---
 
-# AIDevance Recorder — запись встреч и вебинаров
+# AIDevance Recorder — запись встреч и голос в текст
 
 **[Скачать последнюю версию](https://github.com/AIDevance/aidevance-recorder-releases/releases/latest/download/AIDevance-Recorder.exe)** · [Все выпуски](https://github.com/AIDevance/aidevance-recorder-releases/releases) · [Сайт](https://aidevance.github.io/ru/recorder/)
 
-Записывает встречу, вебинар или звонок на вашем компьютере: ваш голос, звук компьютера или и то и другое. Только звук, без видео. Записи остаются у вас и никуда не отправляются.
+Записывает встречу, вебинар или звонок на вашем компьютере: ваш голос, звук компьютера или и то и другое. И превращает голос в текст. Только звук, без видео. Записи и тексты остаются у вас и никуда не отправляются.
 
 ## Что умеет сейчас
 
 - **Две галочки: «Микрофон» и «Звук компьютера».** Можно включить любую одну или обе. Звук компьютера — всё, что он играет: ведущий вебинара, голос собеседника.
 - **Видно, что звук идёт.** У каждого источника свой уровень, и до записи, и во время неё. Если микрофон молчит, выключен или Windows не даёт к нему доступ, программа говорит об этом словами.
 - **Запись, пауза, остановка.** Крупно показано время записи; оно видно и на панели задач.
+- **Голос в текст.** После записи программа сама пишет текст, на русском или английском: со временем и с пометкой, где микрофон, а где компьютер. Текст можно сделать и из любой записи в списке. Всё считается на вашем компьютере, звук никуда не отправляется. В словах бывают ошибки: важное сверяйте с записью.
+- **Диктовка.** Отметьте только «Микрофон», скажите и остановите: текст сразу на экране, с кнопкой «Скопировать».
+- **Модели речи — по желанию.** Галочками «Русская» и «Английская» скачивается только нужное (русская — 51 МБ, английская — 37 МБ); модели общие для программ AIDevance, второй раз не скачиваются, стереть их можно там же.
 - **Длинные записи не теряются.** Файл пишется на диск постоянно: при сбое теряются только последние секунды. Во время записи компьютер сам не засыпает.
 - **Небольшие файлы.** Формат Opus: около 14 МБ за час для одного источника, около 20 МБ за час для двух. Когда пишутся оба, микрофон слева, звук компьютера справа.
 - **Список записей** с длительностью и размером; нажатие включает запись, рядом — кнопка «Открыть папку».
 
 ## Что дальше
 
-- **Расшифровка в текст** на самом компьютере, на русском и английском.
 - **Версия для Android.**
 
 ## Установка
