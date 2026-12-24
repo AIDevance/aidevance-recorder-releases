@@ -18,7 +18,8 @@ Records a meeting, a webinar or a call on your computer: your voice, the compute
 - **Long recordings are not lost.** The file is written to disk all the time: a crash costs only the last seconds. The computer does not fall asleep by itself while recording.
 - **Small files.** Opus: about 14 MB an hour for one source, about 20 MB an hour for two. With both, the microphone is on the left and the computer's sound on the right.
 - **An icon beside the clock.** It shows whether a recording is on. A click opens the window, its menu has the languages. A closed window stays in the icon.
-- **The folder is yours to choose.** It is «Записи встреч» on the desktop unless you pick another in the settings.
+- **The folder is yours to choose.** It is «Аудиозаписи» in your Music folder unless you pick another in the settings.
+- **It updates itself.** New versions come from GitHub and are installed when nobody needs the program, never during a recording. Take the tick off, and they come only when you ask.
 
 ## Coming next
 
@@ -29,7 +30,7 @@ Records a meeting, a webinar or a call on your computer: your voice, the compute
 
 - Open the downloaded file and agree to install. No administrator rights are needed.
 - If Windows says the program is unknown, choose “More info” → “Run anyway”.
-- Recordings are on the desktop, in the folder «Записи встреч», unless you choose another.
+- Recordings are in Music → «Аудиозаписи», unless you choose another folder.
 
 Tell the participants that you are recording: in many countries the law requires it.
 
@@ -55,7 +56,8 @@ Every release lists the SHA-256 of the file. Third-party software in the program
 - **Длинные записи не теряются.** Файл пишется на диск постоянно: при сбое теряются только последние секунды. Во время записи компьютер сам не засыпает.
 - **Небольшие файлы.** Формат Opus: около 14 МБ за час для одного источника, около 20 МБ за час для двух. Когда пишутся оба, микрофон слева, звук компьютера справа.
 - **Значок у часов.** Видно, идёт ли запись. Щелчок открывает окно, в меню — галочки языков. Если закрыть окно крестиком, программа остаётся в значке.
-- **Папка для записей.** По умолчанию — «Записи встреч» на рабочем столе, другую можно выбрать в настройках.
+- **Папка для записей.** По умолчанию — «Аудиозаписи» в вашей папке «Музыка», другую можно выбрать в настройках.
+- **Обновляется сама.** Новые версии приходят с GitHub и ставятся, когда программа не нужна, и никогда — во время записи. Галочку «Обновлять автоматически» можно снять.
 
 ## Что дальше
 
@@ -65,7 +67,7 @@ Every release lists the SHA-256 of the file. Third-party software in the program
 
 - Откройте скачанный файл и согласитесь на установку. Права администратора не нужны.
 - Если Windows скажет, что программа неизвестна, выберите «Подробнее» → «Выполнить в любом случае».
-- Записи лежат на рабочем столе, в папке «Записи встреч», если не выбрать другую.
+- Записи лежат в папке «Музыка» → «Аудиозаписи», если не выбрать другую.
 
 Предупредите участников, что ведёте запись: во многих странах этого требует закон.
 
