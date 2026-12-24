@@ -8,6 +8,7 @@ Records a meeting, a webinar or a call on your computer: your voice, the compute
 
 ## What it does now
 
+- **Meetings at the left, the sound and the text at the right.** The list shows the date and time of every recording. Play the chosen one right there and read its text below; a click on a time in the text plays the sound from that place.
 - **Two checkboxes: the microphone and the computer's sound.** Turn on either one or both. The computer's sound is everything it plays: the webinar's host, the other person's voice.
 - **You see that the sound is there.** Each source has its own level, before and during a recording. If the microphone is silent, muted or blocked by Windows, the program says so in words.
 - **Record, pause, stop.** The time of the recording is shown large, and in the taskbar too.
@@ -16,7 +17,8 @@ Records a meeting, a webinar or a call on your computer: your voice, the compute
 - **Speech models are up to you.** Only what you tick is downloaded (Russian is 51 MB, English is 37 MB); the models are shared by the AIDevance programs, are not downloaded twice, and can be erased in the same place.
 - **Long recordings are not lost.** The file is written to disk all the time: a crash costs only the last seconds. The computer does not fall asleep by itself while recording.
 - **Small files.** Opus: about 14 MB an hour for one source, about 20 MB an hour for two. With both, the microphone is on the left and the computer's sound on the right.
-- **A list of recordings** with their length and size; a click plays one, and a button opens the folder.
+- **An icon beside the clock.** It shows whether a recording is on. A click opens the window, its menu has the languages. A closed window stays in the icon.
+- **The folder is yours to choose.** It is «Записи встреч» on the desktop unless you pick another in the settings.
 
 ## Coming next
 
@@ -27,7 +29,7 @@ Records a meeting, a webinar or a call on your computer: your voice, the compute
 
 - Open the downloaded file and agree to install. No administrator rights are needed.
 - If Windows says the program is unknown, choose “More info” → “Run anyway”.
-- Recordings are on the desktop, in the folder «Записи встреч».
+- Recordings are on the desktop, in the folder «Записи встреч», unless you choose another.
 
 Tell the participants that you are recording: in many countries the law requires it.
 
@@ -43,6 +45,7 @@ Every release lists the SHA-256 of the file. Third-party software in the program
 
 ## Что умеет сейчас
 
+- **Встречи слева, запись и текст справа.** В списке — дата и время каждой записи. Выбранную можно тут же послушать, а под ней прочитать расшифровку; нажатие на время в тексте включает звук с этого места.
 - **Две галочки: «Микрофон» и «Звук компьютера».** Можно включить любую одну или обе. Звук компьютера — всё, что он играет: ведущий вебинара, голос собеседника.
 - **Видно, что звук идёт.** У каждого источника свой уровень, и до записи, и во время неё. Если микрофон молчит, выключен или Windows не даёт к нему доступ, программа говорит об этом словами.
 - **Запись, пауза, остановка.** Крупно показано время записи; оно видно и на панели задач.
@@ -51,7 +54,8 @@ Every release lists the SHA-256 of the file. Third-party software in the program
 - **Модели речи — по желанию.** Галочками «Русская» и «Английская» скачивается только нужное (русская — 51 МБ, английская — 37 МБ); модели общие для программ AIDevance, второй раз не скачиваются, стереть их можно там же.
 - **Длинные записи не теряются.** Файл пишется на диск постоянно: при сбое теряются только последние секунды. Во время записи компьютер сам не засыпает.
 - **Небольшие файлы.** Формат Opus: около 14 МБ за час для одного источника, около 20 МБ за час для двух. Когда пишутся оба, микрофон слева, звук компьютера справа.
-- **Список записей** с длительностью и размером; нажатие включает запись, рядом — кнопка «Открыть папку».
+- **Значок у часов.** Видно, идёт ли запись. Щелчок открывает окно, в меню — галочки языков. Если закрыть окно крестиком, программа остаётся в значке.
+- **Папка для записей.** По умолчанию — «Записи встреч» на рабочем столе, другую можно выбрать в настройках.
 
 ## Что дальше
 
@@ -61,7 +65,7 @@ Every release lists the SHA-256 of the file. Third-party software in the program
 
 - Откройте скачанный файл и согласитесь на установку. Права администратора не нужны.
 - Если Windows скажет, что программа неизвестна, выберите «Подробнее» → «Выполнить в любом случае».
-- Записи лежат на рабочем столе, в папке «Записи встреч».
+- Записи лежат на рабочем столе, в папке «Записи встреч», если не выбрать другую.
 
 Предупредите участников, что ведёте запись: во многих странах этого требует закон.
 
